@@ -2,6 +2,8 @@
 
 # sound-to-light-alert-js
 
+[![ci](https://github.com/andrew-myers-collab/sound-to-light-alert-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sound-to-light-alert-js/actions/workflows/ci.yml)
+
 ## Problem
 
 A deaf or hard-of-hearing person can miss the doorbell, or a baby who cries in the next room. `soundlight` listens for a doorbell that it has learned and for the repeated pitched bursts of a baby cry. It then flashes a light, with a different pattern for each sound. It stores no audio. This repository is the JavaScript version (Node, no dependencies) of the Python project `sound-to-light-alert`. It uses the same rules and gives the same results on the same synthetic data, so that you can compare the two implementations.
