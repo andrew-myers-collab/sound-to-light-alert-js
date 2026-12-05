@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "file": "samples/bell_and_cry.wav",
+      "events": [
+        {
+          "t_s": 4.82,
+          "kind": "cry",
+          "name": "cry",
+          "score": 0.512
+        },
+        {
+          "t_s": 8.98,
+          "kind": "doorbell",
+          "name": "front",
+          "score": 0.999
+        }
+      ]
+    },
+    {
+      "file": "samples/bell_twice.wav",
+      "events": [
+        {
+          "t_s": 1.98,
+          "kind": "doorbell",
+          "name": "front",
+          "score": 0.999
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+template front: 3 recordings, duration 1.46 to 2.21 s
+bell.wav  DOORBELL  expected DOORBELL  OK
+bell_noisy.wav  DOORBELL  expected DOORBELL  OK
+bell_twice.wav  DOORBELL  expected DOORBELL  OK
+other_chime.wav  no event  expected no event  OK
+cry.wav  CRY  expected CRY  OK
+cry_quiet.wav  CRY  expected CRY  OK
+cry_short.wav  no event  expected no event  OK
+speech_like.wav  no event  expected no event  OK
+music_like.wav  no event  expected no event  OK
+phone_ring.wav  no event  expected no event  OK
+bell_and_cry.wav  CRY DOORBELL  expected CRY DOORBELL  OK
+11 file(s): 11 OK, 0 mismatch

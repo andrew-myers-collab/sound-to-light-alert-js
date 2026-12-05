@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "file": "samples/cry_short.wav",
+      "events": []
+    },
+    {
+      "file": "samples/other_chime.wav",
+      "events": []
+    }
+  ]
+}

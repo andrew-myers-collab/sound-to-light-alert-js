@@ -1,0 +1,2 @@
+samples/bell_and_cry.wav: CRY at 4.82 s; DOORBELL front at 8.98 s (sim 1.00)
+samples/cry_short.wav: no event
